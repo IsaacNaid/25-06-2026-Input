@@ -1,0 +1,9 @@
+input:valid ,select:valid{
+    border: 2px solid green;
+    outline-color: green;
+}
+
+input:invalid ,select:invalid{
+    border: 2px solid red;
+    outline-color: red;
+}
